@@ -1,0 +1,309 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>CryptoScan AI - Advanced Memecoin Analysis</title>\
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">\
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">\
+    <style>\
+        :root \{\
+            --primary-color: #6a11cb;\
+            --secondary-color: #2575fc;\
+            --dark-bg: #0a0e27;\
+            --card-bg: #1a1f3a;\
+            --text-light: #e0e0e0;\
+            --accent-color: #00d4ff;\
+            --success-color: #00ff88;\
+            --warning-color: #ff9800;\
+            --danger-color: #ff3d71;\
+        \}\
+\
+        * \{\
+            margin: 0;\
+            padding: 0;\
+            box-sizing: border-box;\
+        \}\
+\
+        body \{\
+            font-family: 'Roboto', sans-serif;\
+            background-color: var(--dark-bg);\
+            color: var(--text-light);\
+            line-height: 1.6;\
+            overflow-x: hidden;\
+        \}\
+\
+        .container \{\
+            width: 90%;\
+            max-width: 1200px;\
+            margin: 0 auto;\
+            padding: 0 20px;\
+        \}\
+\
+        header \{\
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);\
+            padding: 20px 0;\
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);\
+            position: sticky;\
+            top: 0;\
+            z-index: 100;\
+        \}\
+\
+        .header-content \{\
+            display: flex;\
+            justify-content: space-between;\
+            align-items: center;\
+        \}\
+\
+        .logo \{\
+            display: flex;\
+            align-items: center;\
+            font-size: 1.8rem;\
+            font-weight: 700;\
+            color: white;\
+        \}\
+\
+        .logo i \{\
+            margin-right: 10px;\
+            font-size: 2rem;\
+        \}\
+\
+        nav ul \{\
+            display: flex;\
+            list-style: none;\
+        \}\
+\
+        nav ul li \{\
+            margin-left: 25px;\
+        \}\
+\
+        nav ul li a \{\
+            color: white;\
+            text-decoration: none;\
+            font-weight: 500;\
+            transition: color 0.3s;\
+        \}\
+\
+        nav ul li a:hover \{\
+            color: var(--accent-color);\
+        \}\
+\
+        .hero \{\
+            padding: 80px 0;\
+            text-align: center;\
+            background: linear-gradient(135deg, rgba(10, 14, 39, 0.9) 0%, rgba(26, 31, 58, 0.9) 100%), url('https://picsum.photos/seed/crypto-bg/1920/1080.jpg') center/cover no-repeat;\
+        \}\
+\
+        .hero h1 \{\
+            font-size: 3.5rem;\
+            margin-bottom: 20px;\
+            background: linear-gradient(90deg, var(--accent-color), var(--success-color));\
+            -webkit-background-clip: text;\
+            background-clip: text;\
+            color: transparent;\
+        \}\
+\
+        .hero p \{\
+            font-size: 1.3rem;\
+            max-width: 700px;\
+            margin: 0 auto 40px;\
+            color: #b0b0b0;\
+        \}\
+\
+        .cta-button \{\
+            display: inline-block;\
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));\
+            color: white;\
+            padding: 15px 30px;\
+            border-radius: 50px;\
+            font-weight: 600;\
+            font-size: 1.1rem;\
+            text-decoration: none;\
+            transition: transform 0.3s, box-shadow 0.3s;\
+            border: none;\
+            cursor: pointer;\
+        \}\
+\
+        .cta-button:hover \{\
+            transform: translateY(-5px);\
+            box-shadow: 0 10px 20px rgba(106, 17, 203, 0.4);\
+        \}\
+\
+        .bookmarklet-section \{\
+            background-color: var(--card-bg);\
+            padding: 60px 0;\
+            text-align: center;\
+        \}\
+\
+        .bookmarklet-container \{\
+            max-width: 800px;\
+            margin: 0 auto;\
+        \}\
+\
+        .bookmarklet-container h2 \{\
+            font-size: 2.5rem;\
+            margin-bottom: 20px;\
+            color: var(--accent-color);\
+        \}\
+\
+        .bookmarklet-container p \{\
+            font-size: 1.2rem;\
+            margin-bottom: 40px;\
+            color: #b0b0b0;\
+        \}\
+\
+        .bookmarklet \{\
+            display: inline-block;\
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));\
+            color: white;\
+            padding: 15px 30px;\
+            border-radius: 50px;\
+            font-weight: 600;\
+            font-size: 1.1rem;\
+            text-decoration: none;\
+            transition: transform 0.3s, box-shadow 0.3s;\
+            margin-bottom: 20px;\
+            cursor: move;\
+        \}\
+\
+        .bookmarklet:hover \{\
+            transform: translateY(-5px);\
+            box-shadow: 0 10px 20px rgba(106, 17, 203, 0.4);\
+        \}\
+\
+        .instructions \{\
+            background-color: rgba(0, 212, 255, 0.1);\
+            border-left: 4px solid var(--accent-color);\
+            padding: 15px;\
+            margin-top: 30px;\
+            border-radius: 0 10px 10px 0;\
+            text-align: left;\
+        \}\
+\
+        .instructions h3 \{\
+            color: var(--accent-color);\
+            margin-bottom: 10px;\
+        \}\
+\
+        .instructions ol \{\
+            padding-left: 20px;\
+        \}\
+\
+        .instructions li \{\
+            margin-bottom: 10px;\
+        \}\
+\
+        .features \{\
+            padding: 80px 0;\
+        \}\
+\
+        .features h2 \{\
+            text-align: center;\
+            font-size: 2.5rem;\
+            margin-bottom: 50px;\
+            color: var(--accent-color);\
+        \}\
+\
+        .features-grid \{\
+            display: grid;\
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\
+            gap: 30px;\
+        \}\
+\
+        .feature-card \{\
+            background-color: var(--card-bg);\
+            padding: 30px;\
+            border-radius: 15px;\
+            text-align: center;\
+            transition: transform 0.3s, box-shadow 0.3s;\
+        \}\
+\
+        .feature-card:hover \{\
+            transform: translateY(-10px);\
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);\
+        \}\
+\
+        .feature-card i \{\
+            font-size: 3rem;\
+            color: var(--accent-color);\
+            margin-bottom: 20px;\
+        \}\
+\
+        .feature-card h3 \{\
+            font-size: 1.5rem;\
+            margin-bottom: 15px;\
+        \}\
+\
+        .stats \{\
+            padding: 80px 0;\
+            background-color: var(--card-bg);\
+        \}\
+\
+        .stats h2 \{\
+            text-align: center;\
+            font-size: 2.5rem;\
+            margin-bottom: 50px;\
+            color: var(--accent-color);\
+        \}\
+\
+        .stats-grid \{\
+            display: grid;\
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\
+            gap: 30px;\
+        \}\
+\
+        .stat-card \{\
+            text-align: center;\
+            padding: 20px;\
+        \}\
+\
+        .stat-number \{\
+            font-size: 3rem;\
+            font-weight: 700;\
+            color: var(--success-color);\
+            margin-bottom: 10px;\
+        \}\
+\
+        .stat-label \{\
+            font-size: 1.2rem;\
+            color: #b0b0b0;\
+        \}\
+\
+        .testimonials \{\
+            padding: 80px 0;\
+        \}\
+\
+        .testimonials h2 \{\
+            text-align: center;\
+            font-size: 2.5rem;\
+            margin-bottom: 50px;\
+            color: var(--accent-color);\
+        \}\
+\
+        .testimonial-grid \{\
+            display: grid;\
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\
+            gap: 30px;\
+        \}\
+\
+        .testimonial-card \{\
+            background-color: var(--card-bg);\
+            padding: 30px;\
+            border-radius: 15px;\
+            position: relative;\
+        \}\
+\
+        .testimonial-card::before \{\
+            content: '"';\
+            font-size: 5rem;\
+            color: rgba(0, 212, 255, 0.2);\
+            position: absolute;\
+            top: 10px;\
+            left: 20px;}
